@@ -1,0 +1,326 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f4ff;
+  color: #333;
+}
+
+/* ---- HEADER ---- */
+.header {
+  background-color: #2563eb;
+  color: white;
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* 
+.subheading {
+  font:italic; */
+
+.header h1 {
+  font-size: 20px;
+}
+
+/* ---- TIMER ---- */
+.timer {
+  background-color: #16a34a;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.5s;
+}
+
+/* ---- WEBCAM BOX ---- */
+.webcam-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid #2563eb;
+  width: 160px;
+  text-align: center;
+  z-index: 999;
+}
+
+.webcam-box video {
+  width: 160px;
+  height: 120px;
+  display: block;
+}
+
+#cam-status {
+  color: white;
+  font-size: 11px;
+  padding: 4px;
+  background: #111;
+}
+
+/* ---- MAIN CONTAINER ---- */
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 0 20px 100px 20px;
+}
+
+/* ---- QUESTION CARD ---- */
+.question-card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+.question-number {
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.question-text {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+/* ---- ANSWER OPTIONS ---- */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.option:hover {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+}
+
+.option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+.option label {
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* ---- SUBMIT BUTTON ---- */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #16a34a;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submit-btn:hover { background-color: #15803d; }
+
+/* ---- RESULT BOX ---- */
+.result-box {
+  background-image: url("result-bg.jpg"); /* your image file name */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 16px;
+  padding: 36px 30px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+  display: none;
+
+  
+  position: relative;
+}
+
+
+.result-box::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("images_exam.jpeg"); 
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  opacity: 0.15;  
+  z-index: 0;
+}
+
+
+.result-box > * {
+  position: relative;
+  z-index: 1;
+}
+
+.result-box h2 {
+  font-size: 30px;
+  margin-bottom: 6px;
+}
+
+.result-box p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.passed { color: #16a34a; }
+.failed { color: #dc2626; }
+
+/* ---- STAT CARDS ROW (time, accuracy) ---- */
+.stat-row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  border-radius: 12px;
+  padding: 14px 22px;
+  min-width: 110px;
+}
+
+.stat-card span {
+  font-size: 26px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.stat-card p {
+  font-size: 12px;
+  color: #777;
+  margin: 0;
+}
+
+.stat-blue  { background: #eff6ff; }
+.stat-blue span  { color: #2563eb; }
+.stat-green { background: #f0fdf4; }
+.stat-green span { color: #16a34a; }
+
+/* ---- INTELLIGENCE SCORE BOX ---- */
+.iq-box {
+  background: #faf5ff;
+  border: 1px solid #e9d5ff;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 18px 0;
+}
+
+.iq-box h3 {
+  font-size: 14px;
+  color: #7c3aed;
+  margin-bottom: 8px;
+}
+
+.iq-score {
+  font-size: 42px;
+  font-weight: bold;
+  color: #7c3aed;
+}
+
+#intelligenceLabel {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Intelligence bar container */
+.iq-bar-wrap {
+  background: #e9d5ff;
+  border-radius: 20px;
+  height: 12px;
+  margin: 12px auto 4px;
+  width: 90%;
+  overflow: hidden;
+}
+
+/* The coloured fill of the bar */
+#intelligenceBar {
+  height: 12px;
+  border-radius: 20px;
+  width: 0%;
+  transition: width 1.2s ease;
+  background: #7c3aed;
+}
+
+.charts-section {
+  display: none; /* can be used
+}
+
+.chart-box {
+  text-align: center;
+}
+
+.chart-box h4 {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* Legend below pie chart */
+.pie-legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.pie-legend span {
+  font-size: 12px;
+  color: #555;
+  vertical-align: middle;
+}
+
+/* ---- TRY AGAIN BUTTON ----
+.restart-btn {
+  margin-top: 20px;
+  padding: 12px 36px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.restart-btn:hover { background: #1d4ed8; } */

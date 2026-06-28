@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Exam</title>
+  <link rel="stylesheet" href="exam.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Online Examination</h1>
+    <h2 id="subheading">General Studies</h2>
+    <div class="timer" id="timer">15:00</div>
+  </div>
+
+  <!-- WEBCAM BOX (fixed bottom right) -->
+  <div class="webcam-box">
+    <video id="webcam" autoplay muted></video>
+    <p id="cam-status">Starting camera...</p>
+  </div>
+
+  <div class="container">
+
+    <!-- EXAM QUESTIONS -->
+    <div id="examSection">
+
+      <!-- QUESTION 1 -->
+      <div class="question-card" style="background-color: #CCD7C5; opacity: 0.9;">
+        <div class="question-number">Question 1 of 10</div>
+        <div class="question-text">What does HTML stand for?</div>
+        <div class="option"><input type="radio" name="q1" id="q1a" value="wrong"/><label for="q1a">High Tech Markup Language</label></div>
+        <div class="option"><input type="radio" name="q1" id="q1b" value="correct"/><label for="q1b">HyperText Markup Language</label></div>
+        <div class="option"><input type="radio" name="q1" id="q1c" value="wrong"/><label for="q1c">Home Tool Markup Language</label></div>
+        <div class="option"><input type="radio" name="q1" id="q1d" value="wrong"/><label for="q1d">Hyper Transfer Markup Language</label></div>
+      </div>
+
+      <!-- QUESTION 2 -->
+      <div class="question-card" style="background-color: #CCD7C5; opacity: 0.9;">
+        <div class="question-number">Question 2 of 10</div>
+        <div class="question-text">Which CSS property changes the text color?</div>
+        <div class="option"><input type="radio" name="q2" id="q2a" value="wrong"/><label for="q2a">font-color</label></div>
+        <div class="option"><input type="radio" name="q2" id="q2b" value="wrong"/><label for="q2b">text-color</label></div>
+        <div class="option"><input type="radio" name="q2" id="q2c" value="correct"/><label for="q2c">color</label></div>
+        <div class="option"><input type="radio" name="q2" id="q2d" value="wrong"/><label for="q2d">background-color</label></div>
+      </div>
+
+      <!-- QUESTION 3 -->
+      <div class="question-card" style="background-color: #EFD2CB; opacity: 0.9;">
+        <div class="question-number">Question 3 of 10</div>
+        <div class="question-text">What does CSS stand for?</div>
+        <div class="option"><input type="radio" name="q3" id="q3a" value="wrong"/><label for="q3a">Computer Style Sheets</label></div>
+        <div class="option"><input type="radio" name="q3" id="q3b" value="correct"/><label for="q3b">Cascading Style Sheets</label></div>
+        <div class="option"><input type="radio" name="q3" id="q3c" value="wrong"/><label for="q3c">Creative Style System</label></div>
+        <div class="option"><input type="radio" name="q3" id="q3d" value="wrong"/><label for="q3d">Colorful Style Sheets</label></div>
+      </div>
+
+      <!-- QUESTION 4 -->
+      <div class="question-card" style="background-color: #EFD2CB; opacity: 0.9;">
+        <div class="question-number">Question 4 of 10</div>
+        <div class="question-text">Which of the following is the capital of India?</div>
+        <div class="option"><input type="radio" name="q4" id="q4a" value="wrong"/><label for="q4a">Mumbai</label></div>
+        <div class="option"><input type="radio" name="q4" id="q4b" value="correct"/><label for="q4b">New Delhi</label></div>
+        <div class="option"><input type="radio" name="q4" id="q4c" value="wrong"/><label for="q4c">Kolkata</label></div>
+        <div class="option"><input type="radio" name="q4" id="q4d" value="wrong"/><label for="q4d">Bengaluru</label></div>
+      </div>
+
+      <!-- QUESTION 5 -->
+      <div class="question-card" style="background-color: #cfa67e; opacity: 0.9;">
+        <div class="question-number">Question 5 of 10</div>
+        <div class="question-text">What is the total number of recognized countries in the world?</div>
+        <div class="option"><input type="radio" name="q5" id="q5a" value="wrong"/><label for="q5a">185</label></div>
+        <div class="option"><input type="radio" name="q5" id="q5b" value="correct"/><label for="q5b">195</label></div>
+        <div class="option"><input type="radio" name="q5" id="q5c" value="wrong"/><label for="q5c">205</label></div>
+        <div class="option"><input type="radio" name="q5" id="q5d" value="wrong"/><label for="q5d">215</label></div>
+      </div>
+
+      <!-- QUESTION 6 -->
+      <div class="question-card" style="background-color: #cfa67e; opacity: 0.9;">
+        <div class="question-number">Question 6 of 10</div>
+        <div class="question-text">Who was the first President of independent India?</div>
+        <div class="option"><input type="radio" name="q6" id="q6a" value="wrong"/><label for="q6a">Dr. B. R. Ambedkar</label></div>
+        <div class="option"><input type="radio" name="q6" id="q6b" value="wrong"/><label for="q6b">Jawaharlal Nehru</label></div>
+        <div class="option"><input type="radio" name="q6" id="q6c" value="correct"/><label for="q6c">Dr. Rajendra Prasad</label></div>
+        <div class="option"><input type="radio" name="q6" id="q6d" value="wrong"/><label for="q6d">Dr. APJ Abdul Kalam</label></div>
+      </div>
+
+      <!-- QUESTION 7 -->
+      <div class="question-card" style="background-color: #d87f9b; opacity: 0.9;">
+        <div class="question-number">Question 7 of 10</div>
+        <div class="question-text">Which is the longest bone in the human body?</div>
+        <div class="option"><input type="radio" name="q7" id="q7a" value="wrong"/><label for="q7a">Tibia</label></div>
+        <div class="option"><input type="radio" name="q7" id="q7b" value="wrong"/><label for="q7b">Humerus</label></div>
+        <div class="option"><input type="radio" name="q7" id="q7c" value="wrong"/><label for="q7c">Fibula</label></div>
+        <div class="option"><input type="radio" name="q7" id="q7d" value="correct"/><label for="q7d">Femur (Thigh bone)</label></div>
+      </div>
+
+      <!-- QUESTION 8 -->
+      <div class="question-card" style="background-color: #d87f9b; opacity: 0.9;">
+        <div class="question-number">Question 8 of 10</div>
+        <div class="question-text">What is the capital city of the state of Jharkhand?</div>
+        <div class="option"><input type="radio" name="q8" id="q8a" value="correct"/><label for="q8a">Ranchi</label></div>
+        <div class="option"><input type="radio" name="q8" id="q8b" value="wrong"/><label for="q8b">Jamshedpur</label></div>
+        <div class="option"><input type="radio" name="q8" id="q8c" value="wrong"/><label for="q8c">Dhanbad</label></div>
+        <div class="option"><input type="radio" name="q8" id="q8d" value="wrong"/><label for="q8d">Bokaro</label></div>
+      </div>
+
+      <!-- QUESTION 9 -->
+      <div class="question-card" style="background-color: #EE9480; opacity: 0.9;">
+        <div class="question-number">Question 9 of 10</div>
+        <div class="question-text">Who scored the highest runs in a single IPL season?</div>
+        <div class="option"><input type="radio" name="q9" id="q9a" value="wrong"/><label for="q9a">Jos Buttler (863 runs in 2022)</label></div>
+        <div class="option"><input type="radio" name="q9" id="q9b" value="correct"/><label for="q9b">Virat Kohli (973 runs in 2016)</label></div>
+        <div class="option"><input type="radio" name="q9" id="q9c" value="wrong"/><label for="q9c">Shubman Gill (890 runs in 2023)</label></div>
+        <div class="option"><input type="radio" name="q9" id="q9d" value="wrong"/><label for="q9d">David Warner (848 runs in 2016)</label></div>
+      </div>
+
+      <!-- QUESTION 10 -->
+      <div class="question-card" style="background-color: #EE9480; opacity: 0.9;">
+        <div class="question-number">Question 10 of 10</div>
+        <div class="question-text">In which year did India win their first Men's Cricket World Cup?</div>
+        <div class="option"><input type="radio" name="q10" id="q10a" value="wrong"/><label for="q10a">1975</label></div>
+        <div class="option"><input type="radio" name="q10" id="q10b" value="wrong"/><label for="q10b">1979</label></div>
+        <div class="option"><input type="radio" name="q10" id="q10c" value="correct"/><label for="q10c">1983</label></div>
+        <div class="option"><input type="radio" name="q10" id="q10d" value="wrong"/><label for="q10d">2011</label></div>
+      </div>
+
+      <button class="submit-btn" onclick="submitExam()">Submit Exam</button>
+
+    </div>
+    <!-- end examSection -->
+
+
+    <!-- RESULT BOX (hidden until submit) -->
+    <div class="result-box" id="resultBox">
+
+      <!-- Pass / Fail -->
+      <h2 id="resultTitle">🎉 You Passed!</h2>
+      <p id="resultScore">You scored 0 out of 10</p>
+      <p id="resultMessage"></p>
+
+      <!-- Stat cards: time + accuracy -->
+      <div class="stat-row">
+        <div class="stat-card stat-blue">
+          <span id="timeTaken">0m 0s</span>
+          <p>Time taken</p>
+        </div>
+        <div class="stat-card stat-green">
+          <span id="accuracyVal">0%</span>
+          <p>Accuracy</p>
+        </div>
+      </div>
+
+      <!-- Intelligence score box -->
+      <div class="iq-box">
+        <h3>🧠 Pseudo Intelligence Score</h3>
+        <div class="iq-score" id="intelligenceVal">0</div>
+        <span id="intelligenceLabel">Calculating...</span>
+        <div class="iq-bar-wrap">
+          <div id="intelligenceBar"></div>
+        </div>
+        <p style="font-size:11px; color:#aaa; margin-top:6px;">
+          Based on accuracy + speed of completion
+        </p>
+      </div>
+
+      <!-- Charts: Pie + Histogram side by side -->
+      <div class="charts-section">
+
+        <!-- PIE CHART -->
+        <div class="chart-box">
+          <h4>Correct vs Wrong</h4>
+          <canvas id="pieChart" width="200" height="200"></canvas>
+          <div class="pie-legend">
+            <div><span class="legend-dot" style="background:#16a34a;"></span><span>Correct</span></div>
+            <div><span class="legend-dot" style="background:#dc2626;"></span><span>Wrong</span></div>
+          </div>
+        </div>
+
+        <!-- HISTOGRAM -->
+        <div class="chart-box">
+          <h4>Score Breakdown</h4>
+          <canvas id="histChart" width="320" height="210"></canvas>
+        </div>
+
+      </div>
+
+   <button 
+  onclick="window.location.reload()" 
+  style="margin-top:20px; padding:12px 36px; background:#2563eb; color:white; border:none; border-radius:8px; font-size:15px; cursor:pointer;">
+  Try Again
+</button>
+  <!-- end container -->
+
+  <script src="exam.js"></script>
+</body>
+</html>
