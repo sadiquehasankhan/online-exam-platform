@@ -92,7 +92,7 @@ online-exam-platform/
 ## 👨‍💻 Author
 
 Sadique Hasan Khan
- — Web Development interndhip offered by Codec Technologies
+ — Web Development internship opportunity offered by Codec Technologies
 
 ---
 
