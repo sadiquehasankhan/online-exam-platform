@@ -12,7 +12,7 @@ HTML, CSS, and JavaScript — no frameworks, no libraries.
 
 ## ✅ Features
 
-- 10 multiple choice questions
+- 10 multiple choice questions(can be improved in numbers)
 - 15 minute live countdown timer
   - Green → Orange (5 mins left) → Red (1 min left)
   - Auto submits when time runs out
